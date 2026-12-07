@@ -57,9 +57,9 @@
 ```txt
 From: 30 November 2026 - To: 06 December 2026
 
-Total Time: 30 hrs 25 mins
+Total Time: 28 hrs 51 mins
 
-Unknown   30 hrs 25 mins        █████████████████████████   100.00 %
+Unknown   28 hrs 51 mins        █████████████████████████   100.00 %
 ```
 
 <!--END_SECTION:waka-->
