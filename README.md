@@ -57,9 +57,9 @@
 ```txt
 From: 12 December 2026 - To: 18 December 2026
 
-Total Time: 4 hrs 49 mins
+Total Time: 4 hrs 29 mins
 
-Unknown   4 hrs 49 mins         █████████████████████████   100.00 %
+Unknown   4 hrs 29 mins         █████████████████████████   100.00 %
 ```
 
 <!--END_SECTION:waka-->
