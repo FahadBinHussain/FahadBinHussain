@@ -55,12 +55,12 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 16 December 2026 - To: 22 December 2026
+From: 16 December 2026 - To: 23 December 2026
 
-Total Time: 4 hrs 28 mins
+Total Time: 3 hrs 54 mins
 
-Unknown    4 hrs 15 mins         ███████████████████████▓░   95.15 %
-Markdown   0 hrs 13 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   04.85 %
+Unknown    3 hrs 41 mins         ███████████████████████▓░   94.45 %
+Markdown   0 hrs 13 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   05.55 %
 ```
 
 <!--END_SECTION:waka-->
