@@ -57,10 +57,10 @@
 ```txt
 From: 21 December 2026 - To: 27 December 2026
 
-Total Time: 1 hrs 34 mins
+Total Time: 1 hrs 27 mins
 
-Unknown    1 hrs 33 mins         █████████████████████████   99.38 %
-Markdown   0 hrs 1 mins          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.62 %
+Unknown    1 hrs 26 mins         ████████████████████████▓   99.33 %
+Markdown   0 hrs 1 mins          ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.67 %
 ```
 
 <!--END_SECTION:waka-->
